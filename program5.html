@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mouse Click Position</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background: #f4f4f4;
+    }
+
+    #output {
+      margin-top: 20px;
+      padding: 15px;
+      background: white;
+      border: 2px solid #333;
+      display: inline-block;
+      border-radius: 8px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>Mouse Click Position</h1>
+  <p>Click anywhere on the page to see coordinates:</p>
+
+  <div id="output">
+    <p><strong>Client coordinates:</strong> (x, y)</p>
+    <p><strong>Screen coordinates:</strong> (x, y)</p>
+  </div>
+
+  <script>
+    document.addEventListener("click", function(event) {
+      const clientX = event.clientX;
+      const clientY = event.clientY;
+      const screenX = event.screenX;
+      const screenY = event.screenY;
+
+      document.getElementById("output").innerHTML = `
+        <p><strong>Client coordinates:</strong> (${clientX}, ${clientY})</p>
+        <p><strong>Screen coordinates:</strong> (${screenX}, ${screenY})</p>
+      `;
+    });
+  </script>
+</body>
+</html>

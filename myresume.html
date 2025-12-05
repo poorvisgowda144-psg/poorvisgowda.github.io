@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Poorvi S Gowda — Resume</title>
+
+  <!-- Simple, modern styling (editable) -->
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f62fe;
+      --accent-2:#06b6d4;
+      --radius:12px;
+      --max-width:900px;
+      --print-font-size:11pt;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#0f172a;
+      margin:24px;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.97));
+      border-radius:var(--radius);
+      box-shadow:0 8px 30px rgba(12, 25, 60, 0.08);
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:22px;
+    }
+
+    /* Header */
+    .header{
+      grid-column:1 / -1;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      border-bottom:1px dashed #e6eef8;
+      padding-bottom:16px;
+    }
+    .name-block{
+      display:flex;
+      flex-direction:column;
+    }
+    h1{
+      font-size:1.6rem;
+      margin:0;
+      letter-spacing:0.4px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:0.95rem;
+      margin-top:6px;
+    }
+
+    /* Left / main */
+    .main{
+      padding-top:8px;
+    }
+
+    section{
+      background:transparent;
+      margin-bottom:16px;
+    }
+
+    .section-title{
+      font-weight:600;
+      font-size:0.95rem;
+      margin-bottom:10px;
+      color:#0b1220;
+    }
+
+    .summary{
+      background:linear-gradient(90deg, rgba(15,98,254,0.06), rgba(6,182,212,0.04));
+      padding:12px;
+      border-radius:10px;
+      color:#0b1220;
+    }
+
+    .education-item, .job-item, .cert-item, .project-item {
+      margin-bottom:12px;
+    }
+    .edu-head, .job-head{
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      align-items:center;
+      font-weight:600;
+    }
+    .muted { color:var(--muted); font-size:0.92rem; }
+
+    /* Skills badges */
+    .skills-grid{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .skill{
+      background:#f3f6ff;
+      border:1px solid rgba(15,98,254,0.06);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:0.88rem;
+      color:#0f172a;
+    }
+
+    /* Right column (sidebar) */
+    .sidebar{
+      padding:8px 6px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.8));
+      border-radius:10px;
+      border:1px solid rgba(12,25,60,0.04);
+      height:fit-content;
+    }
+    .contact-row{
+      display:flex;
+      align-items:flex-start;
+      gap:10px;
+      margin-bottom:10px;
+    }
+    .contact-label{ font-weight:600; font-size:0.95rem }
+    .contact-value{ color:var(--muted); font-size:0.92rem }
+
+    .pill{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:#eef2ff;
+      margin-right:8px;
+      font-size:0.85rem;
+    }
+
+    .list-compact{ padding-left:14px; margin:6px 0; color:var(--muted) }
+    .project-meta{ font-size:0.88rem; color:var(--muted); margin-top:6px; }
+
+    /* Footer small */
+    .small{ font-size:0.82rem; color:var(--muted) }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .container{ grid-template-columns:1fr; padding:18px }
+      .header{flex-direction:column; align-items:flex-start; gap:8px}
+    }
+
+    /* Print */
+    @media print {
+      body{ margin:0; background: #fff; }
+      .container{ box-shadow:none; border-radius:0; max-width:100%; padding:0; }
+      .header{ border-bottom:1px solid #ddd }
+      *{ color-adjust: exact; -webkit-print-color-adjust: exact; }
+      html, body { font-size: var(--print-font-size); }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main" aria-labelledby="resume-title">
+
+    <!-- Header -->
+    <header class="header" id="resume-title">
+      <div class="name-block">
+        <h1>POORVI S GOWDA</h1>
+        <div class="sub">Aspiring Software Developer • B.E. Computer Science (2021–2025)</div>
+      </div>
+
+      <div class="header-right small" aria-hidden="true" style="text-align:right">
+        <div style="font-weight:600">Open to internships & junior developer roles</div>
+        <div class="muted" style="margin-top:6px">Location: Your City, Karnataka</div>
+      </div>
+    </header>
+
+    <!-- Main column -->
+    <section class="main" aria-label="Main content">
+
+      <!-- Summary -->
+      <section aria-labelledby="summary-title">
+        <div class="section-title" id="summary-title">Career Summary</div>
+        <div class="summary">
+          Motivated and detail-oriented Computer Science engineering student with hands-on experience in programming, web development, embedded systems and small-team projects. Strong problem-solving skills and eagerness to learn new technologies. Seeking internship or entry-level roles in software engineering or embedded systems.
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section aria-labelledby="education-title">
+        <div class="section-title" id="education-title">Education</div>
+
+        <div class="education-item">
+          <div class="edu-head">
+            <div>Bachelor of Engineering — Computer Science &amp; Engineering</div>
+            <div class="muted">2021 — 2025 (Expected)</div>
+          </div>
+          <div class="muted">College Name- Malnad Collage of Engineering , City-Hassan, Karnataka</div>
+          <div class="muted">CGPA: __</div>
+        </div>
+
+        <div class="education-item">
+          <div class="edu-head">
+            <div>PUC – Science (PCMB)</div>
+            <div class="muted">Year</div>
+          </div>
+          <div class="muted">College Name-Masters collage </div>
+        </div>
+
+        <div class="education-item">
+          <div class="edu-head">
+            <div>SSLC</div>
+            <div class="muted">Year</div>
+          </div>
+          <div class="muted">School Name-Podar International School</div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section aria-labelledby="projects-title">
+        <div class="section-title" id="projects-title">Projects</div>
+
+        <article class="project-item">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div style="font-weight:600">Portable ECG Monitoring System</div>
+            <div class="muted">Embedded C • Sensors • Microcontroller</div>
+          </div>
+          <div class="project-meta">Designed and implemented a compact ECG monitoring prototype that acquires, filters and displays heart activity in real-time. Implemented basic signal filtering to reduce noise and developed a small UI for local display. (Role: Hardware + Firmware)</div>
+        </article>       
+
+        <article class="project-item">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div style="font-weight:600">Personal Portfolio Website</div>
+            <div class="muted">HTML • CSS • JavaScript</div>
+          </div>
+          <div class="project-meta">Created a responsive portfolio to showcase projects and skills. Implemented responsive navigation, project gallery and contact section. (Role: Front-end developer)</div>
+        </article>
+
+        <div class="small muted" style="margin-top:6px">Tip: Replace descriptions above with technologies used, your role, and measurable outcomes (what you built, what you improved, metrics if possible).</div>
+      </section>
+
+      <!-- Experience / Internships -->
+      <section aria-labelledby="experience-title">
+        <div class="section-title" id="experience-title">Internships / Experience</div>
+
+        <div class="job-item">
+          <div class="job-head">
+            <div>Intern / Trainee — Company Name (optional)</div>
+            <div class="muted">Duration</div>
+          </div>
+          <div class="muted">Short bullet points describing work, responsibilities, and achievements. Example: Implemented feature X using Y; reduced manual processing time by Z%.</div>
+        </div>
+
+      </section>
+
+      <!-- Certifications -->
+      <section aria-labelledby="cert-title">
+        <div class="section-title" id="cert-title">Certifications</div>
+        <ul class="list-compact">
+          <li>Programming in Python — (Platform) — Year</li>
+          <li>Web Development Basics — (Platform) — Year</li>
+          <li>Java Foundations / Data Structures — (Platform) — Year</li>
+        </ul>
+      </section>
+
+      <!-- Achievements -->
+      <section aria-labelledby="achieve-title">
+        <div class="section-title" id="achieve-title">Achievements & Activities</div>
+        <ul class="list-compact">
+          <li>Participated in college hackathons / coding competitions.</li>
+          <li>Presented projects at college exhibition / technical symposium.</li>
+          <li>Member of technical club / volunteering activities.</li>
+        </ul>
+      </section>
+
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Sidebar / contact and skills">
+
+      <div style="margin-bottom:14px">
+        <div class="section-title">Contact</div>
+
+        <div class="contact-row">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">(+91) 7975834590 /div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">poorvisgowda144@gmail.com</div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Hassan, Karnataka</div>
+        </div>
+
+       
+
+      <div style="margin-bottom:14px">
+        <div class="section-title">Technical Skills</div>
+        <div class="skills-grid" role="list">
+          <span class="skill">C / C++</span>
+          <span class="skill">Java</span>
+          <span class="skill">Python</span>
+          <span class="skill">HTML &amp; CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">Arduino / Embedded C</span>
+          <span class="skill">Git &amp; GitHub</span>
+          <span class="skill">VS Code</span>
+        </div>
+      </div>
+
+      <div style="margin-bottom:12px">
+        <div class="section-title">Soft Skills</div>
+        <div class="list-compact">
+          <div>Communication • Teamwork • Time Management</div>
+          <div>Leadership • Problem Solving • Adaptability</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">Languages</div>
+        <div class="list-compact">English • Kannada • Hindi (optional)</div>
+      </div>
+
+    </aside>
+
+    <!-- Footer tiny -->
+    <div style="grid-column:1 / -1; margin-top:10px; display:flex;justify-content:space-between;align-items:center;">
+      <div class="small muted">Resume generated for Poorvi S Gowda — edit the placeholders to add your details.</div>
+      <div class="small muted">Designed for print & web</div>
+    </div>
+
+  </main>
+
+  <!-- Small helper: copy-to-clipboard (email) optional -->
+  <script>
+    // No external JS required. Use browser's Print (Ctrl/Cmd+P) to save as PDF.
+    // You can add JS here to dynamically fill placeholders if desired.
+  </script>
+</body>
+</html>

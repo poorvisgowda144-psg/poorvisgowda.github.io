@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poorvi Gowda | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #0a0f24;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            position: fixed;
+            top: 0;
+            background: rgba(10, 15, 36, 0.85);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+        }
+
+        header h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #00d4ff;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        /* Home Section */
+        #home {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            background: linear-gradient(135deg, #0a0f24, #12244f);
+        }
+
+        .home-content {
+            max-width: 550px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .home-content h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .home-content h1 span {
+            color: #00d4ff;
+        }
+
+        .home-content p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #00d4ff;
+            border: none;
+            border-radius: 30px;
+            color: black;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 15px;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            background: #00aacc;
+        }
+
+        /* Resume Buttons */
+        .resume-buttons {
+            margin-top: 15px;
+        }
+
+        /* Section Title */
+        section {
+            padding: 80px 40px;
+        }
+
+        .title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        #about p {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+            font-size: 17px;
+            color: #cbd5e1;
+        }
+
+        /* Skills Section */
+        .skills-box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .skill {
+            background: #12244f;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: 0.3s;
+            border: 1px solid #1e3a8a;
+        }
+
+        .skill:hover {
+            transform: scale(1.1);
+            background: #1e3a8a;
+        }
+
+        /* Projects Section */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #12244f;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+            border: 1px solid #1e3a8a;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            background: #1e3a8a;
+        }
+
+        /* Resume Section */
+        .resume-box {
+            max-width: 800px;
+            margin: auto;
+            background: #12244f;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #1e3a8a;
+            line-height: 1.8;
+        }
+
+        .resume-box h3 {
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0a0f24;
+            color: #8ea6c1;
+            margin-top: 40px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Poorvi</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+    </nav>
+</header>
+
+<section id="home">
+    <div class="home-content">
+        <h1>Hello, I'm <span>Poorvi</span></h1>
+        <p>
+            A passionate 2nd-year engineering student with growing knowledge and curiosity in the tech field.
+        </p>
+
+        <div class="resume-buttons">
+            <a href="resume.html" target="_blank" class="btn">View Resume</a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <p>
+        I am a student with a passion for web development, UI design, and problem-solving.  
+        My focus is on improving my development skills and building real-world projects  
+        that help me grow professionally.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="title">Skills</h2>
+    <div class="skills-box">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">UI/UX Basics</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">Projects</h2>
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>ECG Portable Machines Development</h3>
+            <p>
+                A project focused on developing a compact portable ECG device  
+                designed for real-time heart activity monitoring and medical assessment.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Error Detection and Correction in Python</h3>
+            <p>
+                Implemented CRC and Hamming Code algorithms in Python  
+                to ensure reliable and accurate data transmission.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="resume">
+    <h2 class="title">Resume</h2>
+
+    <div class="resume-buttons" style="text-align:center; margin-bottom:20px;">
+        <a href="C:\Users\Gurudath\Desktop\poo.html\resume.html" target="_blank" class="btn">View Resume</a>
+        <a href="C:\Users\Gurudath\Desktop\poo.html\resume.pdf" download class="btn">Download Resume</a>
+    </div>
+
+    <div class="resume-box">
+        <h3>Career Objective</h3>
+        <p>
+            A motivated and detail-oriented 2nd-year Computer Science Engineering student with a strong interest 
+            in web development, UI design, and problem-solving.
+        </p>
+
+        <h3>Education</h3>
+        <p>
+            <strong>B.E. Computer Science Engineering</strong><br>
+            CGPA: 8.3<br>
+            Highlights: Data Structures, Web Technologies<br><br>
+
+            <strong>PUC – Master's College</strong><br>
+            Percentage: 94% (2023)<br>
+            Stream: PCMB<br><br>
+
+            <strong>SSLC – Podar International School</strong><br>
+            Year Completed: 2021
+        </p>
+
+        <h3>Technical Skills</h3>
+        <p>
+            C, C++, Java, Python, HTML, CSS, MySQL, Git, GitHub
+        </p>
+
+        <h3>Soft Skills</h3>
+        <p>
+            Communication, Problem Solving, Teamwork, Leadership
+        </p>
+
+        <h3>Projects</h3>
+        <p>
+            <strong>1. Portable ECG Monitoring System:</strong> Data visualization & real-time analysis.<br>
+            <strong>2. Error Detection and Correction:</strong> CRC & Hamming Code in Python.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Poorvi Gowda | All Rights Reserved
+</footer>
+
+</body>
+</html>

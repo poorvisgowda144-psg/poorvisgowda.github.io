@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stock Ordering</title>
+
+<style>
+#layer1, #layer2, #layer3 {
+    border: solid thick black;
+    padding: 10px;
+    width: 300px;
+    height: 200px;
+    position: absolute;
+}
+
+#layer1 {
+    background-color: brown;
+    top: 100px;
+    left: 200px;
+    z-index: 0;
+}
+
+#layer2 {
+    background-color: grey;
+    top: 150px;
+    left: 250px;
+    z-index: 0;
+}
+
+#layer3 {
+    background-color: white;
+    top: 200px;
+    left: 300px;
+    z-index: 0;
+}
+</style>
+
+</head>
+
+<body>
+
+<script>
+
+function bringToFront(layerID) {
+    document.getElementById("layer1").style.zIndex = 1;
+    document.getElementById("layer2").style.zIndex = 2;
+    document.getElementById("layer3").style.zIndex = 3;
+
+    
+    document.getElementById(layerID).style.zIndex = 10;
+}
+</script>
+
+<div id="layer1" onmouseover="bringToFront('layer1')">
+  This is first (bottom) layer<br>Hello everyone
+</div>
+
+<div id="layer2" onmouseover="bringToFront('layer2')">
+  This is middle layer
+</div>
+
+<div id="layer3" onmouseover="bringToFront('layer3')">
+  This is top layer
+</div>
+
+</body>
+</html>
+	
